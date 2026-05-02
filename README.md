@@ -246,3 +246,5 @@ Bien que certaines **bonnes pratiques soient présentes** (détection de root), 
 > **Recommandation finale :** Traiter en priorité les 3 vulnérabilités critiques/élevées avant toute mise en production ou distribution de l'application.
 
 ---
+<img width="1440" height="900" alt="E1 2 3 4" src="https://github.com/user-attachments/assets/3927e57b-74e6-440b-9cb1-6146bd1acfce" />
+<img width="1434" height="450" alt="resources arsc" src="https://github.com/user-attachments/assets/774e6089-6b69-4b0f-af55-12eb64132e5d" />
