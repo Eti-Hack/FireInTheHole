@@ -247,4 +247,8 @@ Bien que certaines **bonnes pratiques soient présentes** (détection de root), 
 
 ---
 <img width="1440" height="900" alt="E1 2 3 4" src="https://github.com/user-attachments/assets/3927e57b-74e6-440b-9cb1-6146bd1acfce" />
-<img width="1434" height="450" alt="resources arsc" src="https://github.com/user-attachments/assets/774e6089-6b69-4b0f-af55-12eb64132e5d" />
+<img width="1434" height="450" alt="resources arsc" src="https://github.com/user-attachments/assets/774e6089-6b69-4b0f-af55-12eb64132e5d" /><img width="1434" height="219" alt="-(kali@kali)- ~DesktopSEC MOBILE" src="https://github.com/user-attachments/assets/e95ed7fb-f8d3-4e36-bd64-708a48a8ddc5" />
+<img width="936" height="622" alt="Capture d’écran 2026-05-02 à 05 01 00" src="https://github.com/user-attachments/assets/8da0a307-11fe-47fe-b9b7-8543708a9f34" />
+<img width="1440" height="900" alt="012340-06" src="https://github.com/user-attachments/assets/f0f82b0e-8bfa-4f04-81da-55a20361023e" />
+
+
